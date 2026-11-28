@@ -1,6 +1,6 @@
 # Retail Sales & Customer Analytics with PostgreSQL
 
-![Project Cover](https://github.com/datawithdickson/retail_sales_customer_analytics/blob/main/Screenshot%20(34).png)
+![Project Cover](Turkiye's retail sales surge 13_7% in May despite trade dip.jfif)
 
 ## Project Components
 
