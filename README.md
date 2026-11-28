@@ -1,6 +1,6 @@
 # Retail Sales & Customer Analytics with PostgreSQL
 
-![Project Cover](https://github.com/datawithdickson/retail_sales_customer_analytics/blob/main/pexels-karola-g-5632398.jpg)
+![Project Cover](https://github.com/datawithdickson/retail_sales_customer_analytics/blob/main/Image.jfif)
 
 ## Project Components
 
